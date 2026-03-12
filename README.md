@@ -55,13 +55,13 @@ pip install opencv-python
 1️⃣ Download or clone the repository
 
 ```
-git clone https://github.com/ravigautam7739/Smart-Attendance-System.git
+[git clone https://github.com/ravigautam7739/Smart-Attendance-System.git](https://github.com/ravigautam7739/Smart-Attendance-System)
 ```
 
 2️⃣ Open the project folder
 
 ```
-cd smart-attendance-system
+cd Smart-Attendance-System
 ```
 
 3️⃣ Run the Python script
